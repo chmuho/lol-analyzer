@@ -1,11 +1,12 @@
 {
   "name": "lol-analyzer",
   "version": "1.0.0",
-  "description": "",
+  "description": "MUHO-LOL 소환사 검색과 전적 비교",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "test": "node --test summary.test.js"
   },
   "keywords": [],
   "author": "",

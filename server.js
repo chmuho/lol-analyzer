@@ -273,7 +273,7 @@ async function loadDdragonData() {
   }
 }
 
-loadDdragonData();
+if (require.main === module) loadDdragonData();
 
 /*
 https.get(`https://ddragon.leagueoflegends.com/cdn/${DDRAGON_VERSION}/data/ko_KR/champion.json`, (res) => {
@@ -1072,4 +1072,6 @@ app.get('/api/summoner/:name/:tag', async (req, res) => {
   }
 });
 
-app.listen(PORT, () => console.log(`서버 실행: http://localhost:${PORT}`));
+if (require.main === module) app.listen(PORT, () => console.log(`서버 실행: http://localhost:${PORT}`));
+
+module.exports = { buildRecentSummary, countOpeningStreak };
